@@ -14,4 +14,10 @@ I am a first-semester BS-Cybersecurity student.
 To improve my technical skills and become a professional information security analyst.
 
 **Course:** 
-Application of ICT Lab
+Application of AICT Lab
+
+## Hobbies
+- Learning programming
+- Exploring technology
+- Reading
+- Doing Art & Craft

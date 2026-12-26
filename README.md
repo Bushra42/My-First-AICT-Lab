@@ -1,2 +1,17 @@
-# My-First-AICT-Lab
-This is my first GitHub Repository
+# My AICT Lab Portfolio
+
+## About Me
+I am a first-semester BS-Cybersecurity student.
+
+## Skills
+- MS Word
+- MS Excel
+- Snap! Programming
+- Git and GitHub
+- Python
+
+## Goal
+To improve my technical skills and become a professional information security analyst.
+
+**Course:** 
+Application of ICT Lab
